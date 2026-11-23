@@ -1,6 +1,6 @@
 # Hi, I'm Lisa
 
-**Backend Python Developer** | Almaty, Kazakhstan | Open to remote work
+**Backend Python Developer** | CEST (UTC +2) | Open to remote work
 
 I build fast, reliable backend services in Python: high-load APIs, real-time features, and data pipelines. I have 3+ years of commercial experience in Scrum teams of different sizes, and I am growing from junior to middle backend developer.
 
