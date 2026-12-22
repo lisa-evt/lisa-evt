@@ -21,4 +21,4 @@ I write on LinkedIn about professional development, my personal journey, and tec
 
 ## Contact
 
-LinkedIn: [Yelizaveta Khlebodarova](www.linkedin.com/in/yelizaveta-khlebodarova) | Email: [ekhlebodarova0916@gmail.com](mailto:ekhlebodarova0916@gmail.com)
+Email: [ekhlebodarova0916@gmail.com](mailto:ekhlebodarova0916@gmail.com) | Messengers: [Telegram](https://t.me/evalotii) / [WhatsApp](https://t.me/evalotii) @lisaevtt
